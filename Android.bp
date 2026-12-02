@@ -6,6 +6,10 @@ soong_namespace {
     imports: [
         "vendor/motorola/sm8475-common",
         "hardware/motorola",
+        "vendor/qcom/common/vendor/adreno/s",
+        "vendor/qcom/common/vendor/dsprpcd",
+        "vendor/qcom/common/vendor/media/5.10",
+        "vendor/qcom/common/vendor/qseecomd",
     ],
 }
 
