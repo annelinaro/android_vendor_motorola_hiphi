@@ -7733,6 +7733,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libgui_buffer_shim_vendor",
+                "libgui",
                 "libutils",
                 "libcutils",
                 "liblog",
